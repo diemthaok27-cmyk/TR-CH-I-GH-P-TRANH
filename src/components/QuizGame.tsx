@@ -22,6 +22,20 @@ export const QuizGame: React.FC<QuizGameProps> = ({ questions, onComplete }) => 
 
   const currentQuestion = questions[currentIndex];
 
+  if (!currentQuestion) {
+    return (
+      <div className="flex flex-col items-center justify-center p-12 bg-white rounded-3xl shadow-xl border-4 border-[#F2D027] max-w-md mx-auto">
+        <h2 className="text-2xl font-bold text-[#024059] mb-4 text-center">Không tìm thấy câu hỏi!</h2>
+        <button 
+          onClick={() => onComplete(score)}
+          className="bg-[#024059] text-white px-8 py-3 rounded-full font-bold hover:bg-[#024059]/90 transition-all"
+        >
+          Quay lại
+        </button>
+      </div>
+    );
+  }
+
   // Map gesture to option index
   const gestureToIndex = (g: Gesture): number | null => {
     if (g === 'fist') return 0;
