@@ -1,0 +1,8 @@
+{
+  "name": "Van Gogh Art Quest",
+  "description": "An interactive art game using hand gestures to learn about Van Gogh's masterpieces through quizzes and puzzles.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
